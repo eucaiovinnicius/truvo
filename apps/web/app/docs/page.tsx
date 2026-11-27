@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import Link from 'next/link';
 import Logo from '@/appui/components/Logo';
 import { CodeBlock } from './CodeBlock';
 
@@ -44,12 +45,12 @@ export default function DocsPage() {
           <span className="text-slate-300">/</span>
           <span className="text-sm font-medium text-slate-500">Docs de Integração</span>
           <span className="flex-1" />
-          <a
+          <Link
             href="/"
             className="rounded-lg border border-slate-200 px-3 py-1.5 text-sm text-slate-600 transition hover:border-indigo-400 hover:text-indigo-600"
           >
             Abrir app →
-          </a>
+          </Link>
         </div>
       </header>
 

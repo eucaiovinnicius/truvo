@@ -183,6 +183,13 @@
       "when": 1791856371586,
       "tag": "0025_demonic_changeling",
       "breakpoints": true
+    },
+    {
+      "idx": 26,
+      "version": "7",
+      "when": 1792365851870,
+      "tag": "0026_revoke_rls_auto_enable_client_execute",
+      "breakpoints": true
     }
   ]
 }
